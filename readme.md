@@ -26,3 +26,7 @@ Chat with your PDFs locally using Gemma + LangChain + FastAPI
 ## Usage
 - POST /upload → upload a PDF
 - POST /ask    → ask a question
+
+## Demo
+
+![Swagger UI](/Rag_project/image.png)

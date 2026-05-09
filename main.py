@@ -6,7 +6,7 @@ app = FastAPI()
 chain = build_pipeline(r"SimulationPdf.pdf")
 
 @app.post("/summery")
-async def fun(query: str):
+async def summery(query: str):
    print(query)
    res = chain.invoke(query)
    return {"answer":res}
