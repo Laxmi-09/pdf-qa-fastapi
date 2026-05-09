@@ -2,6 +2,10 @@
 
 Chat with your PDFs locally using Gemma + LangChain + FastAPI
 
+## Demo
+
+![Swagger UI](image.png)
+
 ## Stack
 - Gemma3 (via Ollama) — local LLM
 - ChromaDB — vector store
@@ -27,6 +31,3 @@ Chat with your PDFs locally using Gemma + LangChain + FastAPI
 - POST /upload → upload a PDF
 - POST /ask    → ask a question
 
-## Demo
-
-![Swagger UI](/Rag_project/image.png)
